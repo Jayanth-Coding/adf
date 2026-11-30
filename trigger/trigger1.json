@@ -1,0 +1,25 @@
+{
+	"name": "trigger1",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "google-to-adls",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/container1/blobs/*",
+			"blobPathEndsWith": "*",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/31f03d19-3a6f-48f3-80d5-c7c4a876ea56/resourceGroups/rg_clean/providers/Microsoft.Storage/storageAccounts/saclean",
+			"events": [
+				"Microsoft.Storage.BlobDeleted"
+			]
+		}
+	}
+}
