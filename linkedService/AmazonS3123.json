@@ -1,0 +1,27 @@
+{
+	"name": "AmazonS3123",
+	"properties": {
+		"annotations": [],
+		"type": "AmazonS3",
+		"typeProperties": {
+			"serviceUrl": "https://s3.amazonaws.com",
+			"accessKeyId": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "AzureKeyVault123",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "s3accesskey"
+			},
+			"secretAccessKey": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "AzureKeyVault123",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "s3secretaccesskey"
+			},
+			"authenticationType": "AccessKey"
+		}
+	}
+}
