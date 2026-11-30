@@ -1,0 +1,24 @@
+{
+	"name": "aws_s3_file",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AmazonS3123",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AmazonS3Location",
+				"bucketName": "copy-to-sa-bucket",
+				"folderPath": "adf-copy",
+				"fileName": "samefile.txt"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": false,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}

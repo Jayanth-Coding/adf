@@ -1,0 +1,28 @@
+{
+	"name": "azure_sa_file",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureBlobStorage123",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "phi_lab_databricks.sql",
+				"container": "container1"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "-- ============================================================",
+				"type": "String"
+			}
+		]
+	}
+}
