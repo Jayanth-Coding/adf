@@ -1,5 +1,5 @@
 {
-	"name": "DelimitedText123",
+	"name": "azure_sa_file",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "AzureBlobStorage123",
