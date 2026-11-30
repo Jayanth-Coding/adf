@@ -1,0 +1,16 @@
+{
+	"name": "adf-instance-94400",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ca950395-fc6b-4d9b-8cf2-1c09c6b9a58c",
+		"tenantId": "8b21b464-5474-41db-b6f8-d727bbd84de3"
+	}
+}
